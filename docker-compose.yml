@@ -1,0 +1,23 @@
+services:
+  superar1_landing_agrovet:
+    build: .
+
+    container_name: superar1_landing_agrovet
+
+    restart: unless-stopped
+
+    ports:
+      - "8092:80"
+
+    env_file:
+      - .env
+
+    volumes:
+      - ./public/uploads:/var/www/html/public/uploads
+
+    networks:
+      - moodle_net
+
+networks:
+  moodle_net:
+    external: true
