@@ -27,7 +27,7 @@ define('PUBLIC_PATH', PROJECT_ROOT . '/public');
 // ===========================================
 
 // Dominio absoluto (para assets, imágenes, SEO, correos, etc.)
-define('BASE_PATH', 'https://agrovet.superarse.ec');
+define('BASE_PATH', 'https://agrovet.superarse.edu.ec');
 
 // Ruta base del proyecto dentro del servidor
 // AJUSTA si cambias la carpeta del proyecto
